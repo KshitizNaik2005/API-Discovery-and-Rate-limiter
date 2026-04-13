@@ -1,0 +1,26 @@
+[
+ { "text": "weather tomorrow", "intent": "Weather" },
+ { "text": "temperature forecast", "intent": "Weather" },
+ { "text": "rain prediction", "intent": "Weather" },
+
+ { "text": "send sms", "intent": "Communication" },
+ { "text": "send email", "intent": "Communication" },
+ { "text": "message api", "intent": "Communication" },
+
+ { "text": "make payment", "intent": "Finance" },
+ { "text": "payment gateway", "intent": "Finance" },
+ { "text": "process payment", "intent": "Finance" },
+
+ { "text": "maps location", "intent": "Maps" },
+ { "text": "find address", "intent": "Maps" },
+ { "text": "geolocation api", "intent": "Maps" },
+
+ { "text": "login authentication", "intent": "Authentication" },
+ { "text": "user login api", "intent": "Authentication" },
+
+ { "text": "machine learning api", "intent": "AI" },
+ { "text": "ai text generation", "intent": "AI" },
+
+ { "text": "database storage", "intent": "Database" },
+ { "text": "store data api", "intent": "Database" }
+]
