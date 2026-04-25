@@ -94,14 +94,8 @@ This project solves these issues by implementing:
 
 # 🧪 Example Rate Limit Configuration
 
-```json
-{
-  "window": "60 seconds",
-  "maxRequests": 100,
-  "blockDuration": "5 minutes"
-}
 
-📊 Use Cases
+# 📊 Use Cases
 
 This project can be used for:
 
@@ -111,7 +105,7 @@ Microservices Traffic Control
 Cybersecurity Demonstrations
 Backend Performance Optimization
 Preventing API Abuse
-📈 Future Improvements
+# 📈 Future Improvements
 
 Possible enhancements:
 
