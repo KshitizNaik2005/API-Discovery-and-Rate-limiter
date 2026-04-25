@@ -100,3 +100,42 @@ This project solves these issues by implementing:
   "maxRequests": 100,
   "blockDuration": "5 minutes"
 }
+
+📊 Use Cases
+
+This project can be used for:
+
+API Gateway Security
+Backend API Protection
+Microservices Traffic Control
+Cybersecurity Demonstrations
+Backend Performance Optimization
+Preventing API Abuse
+📈 Future Improvements
+
+Possible enhancements:
+
+Web dashboard for monitoring
+Distributed rate limiting
+Redis-based caching
+AI-based anomaly detection
+Role-based API access control
+API analytics visualization
+Integration with API Gateway
+🧠 Learning Objectives
+
+This project demonstrates knowledge of:
+
+API Security Concepts
+Middleware Development
+Rate Limiting Algorithms
+Backend System Design
+Request Monitoring
+Cybersecurity Fundamentals
+📜 License
+
+This project is licensed under the MIT License.
+
+👨‍💻 Author
+
+Kshitiz Naik
